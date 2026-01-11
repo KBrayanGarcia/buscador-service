@@ -1,0 +1,19 @@
+server:
+  port: 0   # puerto dinámico (muy recomendado)
+
+spring:
+  application:
+    name: buscador-service
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true
+
+elasticsearch:
+  url: https://bold-beech-1km27sfb.us-east-1.bonsaisearch.net
+  index: libros
+  username: b10e80ad9f
+  password: 077629bad8cb60bb29dc
